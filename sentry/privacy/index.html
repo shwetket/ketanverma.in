@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentry privacy policy</title>
+<style>
+  :root { --bg: #ffffff; --text: #1a1f2b; --muted: #5b6475; --accent: #2563eb; --rule: #e3e7ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1320; --text: #e6ebf3; --muted: #9aa5b8; --accent: #38bdf8; --rule: #1f2a3c; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--rule); }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="/sentry/">Sentry</a></p>
+<h1>Sentry privacy policy</h1>
+<p class="muted">Effective 15 November 2026. Applies to the Sentry app for Android (package <code>in.ketanverma.familysentry</code>).</p>
+
+<p>Sentry is a private record of your household: its people, money, health and home. It is built so that your record
+stays on your phone. There is no Sentry server and no Sentry account. The developer cannot see your record.</p>
+
+<h2>What stays on your phone</h2>
+<p>Everything you enter, import or that Sentry works out is kept in one database inside the app's private storage on
+your phone. Other apps cannot read it. Sentry does not use Android's own cloud backup for it. Uninstalling the app
+deletes it, unless you have made a backup (below).</p>
+
+<h2>What leaves your phone, and only when you choose it</h2>
+<table>
+  <tr><th>Feature</th><th>What is sent</th><th>Where</th></tr>
+  <tr>
+    <td>Encrypted backup</td>
+    <td>Your whole record, encrypted on the phone with AES-256 before it leaves. The key is yours: it stays on your
+      phone and, if you choose, in your Google Password Manager. Without it the file cannot be read.</td>
+    <td>A Sentry folder in <strong>your own</strong> Google Drive. Sentry can see only the files it created there.</td>
+  </tr>
+  <tr>
+    <td>Calendar</td>
+    <td>Dates you track, such as a deposit maturing, a loan ending or a policy renewing, as event titles and dates.
+      Nothing about your health is sent.</td>
+    <td>A calendar Sentry creates in <strong>your own</strong> Google Calendar. Sentry cannot see your other calendars.</td>
+  </tr>
+  <tr>
+    <td>Reading a statement or photo with AI</td>
+    <td>The statement file or picture you choose.</td>
+    <td>Google's Gemini service, using <strong>your own</strong> Gemini API key. Google's terms for that key apply.</td>
+  </tr>
+  <tr>
+    <td>Reading a medical report with AI</td>
+    <td>The report file or photos you choose, to read each test's result and the lab's own range. Nothing is saved
+      until you have checked each row. Lab results are never sent with Ask Sentry or Share with AI.</td>
+    <td>Google's Gemini service, using <strong>your own</strong> Gemini API key. On a free key, Google's terms let
+      people at Google read what is sent, so Sentry warns you each time before a report goes. You can always type a
+      report in by hand instead.</td>
+  </tr>
+  <tr>
+    <td>Ask Sentry and Share with AI</td>
+    <td>The parts of your record you pick, at the level of detail you pick, with your question. Phone numbers and
+      email addresses are never included. Sentry warns you before anything is sent.</td>
+    <td>Ask Sentry: Gemini, with your own key. Share with AI: wherever you share the text (another app, the clipboard,
+      or a file you save in your own Google Drive).</td>
+  </tr>
+  <tr>
+    <td>Reporting a problem</td>
+    <td>The app's last 50 error messages. They are written to leave out the figures in your record, and you can read them before sending.</td>
+    <td>Only where you send them: an email or app you pick, or your own Google Drive.</td>
+  </tr>
+</table>
+<p>Each of these is off until you turn it on, and Sentry works fully without any of them.</p>
+
+<h2>Information from your phone</h2>
+<ul>
+  <li><strong>Contacts</strong> (only if you link a family member to a contact): the contact's name, phone number and
+    email are copied into that member's record, and their photo is shown from your contacts app each time. Nothing
+    is sent anywhere, except inside your encrypted backup.</li>
+  <li><strong>Health Connect</strong> (only if you connect it): weight, blood pressure, blood glucose, exercise and
+    distance are read into your health record. Sentry reads only; it never writes to Health Connect, and the data is
+    never used for advertising or shared with anyone.</li>
+  <li><strong>Calendars on your phone</strong> (only if you pick one to show): the events of the calendars you pick
+    are read from your phone each time Sentry's calendar page opens, to show beside your household's dates. They are
+    never stored, backed up or sent anywhere.</li>
+  <li><strong>Google sign-in</strong> (only for Drive and Calendar): Google tells Sentry which account to use. Sentry
+    asks only for access to the files and calendar it creates.</li>
+</ul>
+
+<h2>What Sentry does not do</h2>
+<ul>
+  <li>No advertising, no analytics, no tracking and no data brokers.</li>
+  <li>Sentry does not sell, rent or share your information with anyone.</li>
+  <li>The developer receives nothing from the app, unless you choose to send a problem report.</li>
+</ul>
+
+<h2>Deleting your information</h2>
+<p>Settings, Reset clears parts of your record. Uninstalling the app deletes the record on the phone. Backups and
+calendar events in your Google account are yours: delete them in Google Drive and Google Calendar, and remove Sentry's
+access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Children</h2>
+<p>Sentry is meant for adults managing their household. It may hold records about children in your family that you
+enter yourself; it does not collect information from children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version is posted here with a new date. Questions:
+<a href="mailto:ketann.verma@gmail.com">ketann.verma@gmail.com</a>.</p>
+</main>
+</body>
+</html>

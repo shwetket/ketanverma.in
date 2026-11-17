@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 60 64" width="240" height="256">
+  <title>AKAI mark on a transparent background, for use inside the app</title>
+  <path d="M54 28 L80 50 L73 50 L73 78 L35 78 L35 50 L28 50 Z"
+        fill="#0B5E5A" stroke="#0B5E5A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M47 54 H61 V84 L54 78 L47 84 Z" fill="#E9A23B"/>
+</svg>
